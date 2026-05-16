@@ -1,0 +1,6 @@
+# Whitelist approach: ignore everything, only allow the site files
+*
+!.gitignore
+!index.html
+!files/
+!files/Morocco Trip _offline_.html
